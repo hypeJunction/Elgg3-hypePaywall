@@ -18,7 +18,7 @@
   "require": {
     "php": ">=8.3",
     "ext-intl": "*",
-    "elgg/elgg": "~7.0.0",
+    "elgg/elgg": "^7.0",
     "composer/installers": "^2.0",
     "moneyphp/money": "^3.1"
   },
@@ -29,6 +29,5 @@
     "psr-4": {
       "hypeJunction\\\\Paywall\\\\": "classes/hypeJunction/Paywall/"
     }
-  },
-  "version": "1.2.4"
+  }
 }
