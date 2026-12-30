@@ -22,7 +22,7 @@
 		"moneyphp/money": "^3.1"
 	},
 	"extra": {
-		"installer-name": "hypePaywall"
+		"installer-name": "hypepaywall"
 	},
 	"autoload": {
 		"psr-0": {
